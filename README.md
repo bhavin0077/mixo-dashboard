@@ -16,3 +16,6 @@
 ### Run locally
 npm install
 npm start
+
+### Live Demo URL 
+https://mixo-dashboard-theta.vercel.app/
