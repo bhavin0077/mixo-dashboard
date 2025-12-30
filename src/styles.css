@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+nav a {
+  margin-right: 12px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+.badge {
+  padding: 4px 8px;
+  color: white;
+  border-radius: 4px;
+}
+
+.badge.active { background: green; }
+.badge.paused { background: orange; }
+.badge.completed { background: gray; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td, th {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.navbar .nav-link {
+  color: #ccc;
+}
+
+.navbar .nav-link.active {
+  color: #fff;
+  font-weight: 600;
+  border-bottom: 2px solid #0d6efd;
+}
